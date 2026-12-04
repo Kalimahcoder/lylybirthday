@@ -44,8 +44,8 @@ const CONFIG = {
 
   // Bài hát bạn tự thu âm (.mp3 hoặc .m4a đều được)
   song: {
-    src: "assets/music/song.mp3",
-    title: "Tên bài hát",
+    src: "assets/music/Mo.mp4",
+    title: "Mơ",
     note: "Hát không hay lắm, nhưng là thật lòng đó.",
   },
 
