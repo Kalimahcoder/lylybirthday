@@ -32,9 +32,8 @@ const CONFIG = {
 
   // Lá thư — hiện ra như đang gõ từng chữ
   letter: {
-    greeting: "Gửi em yêu,",
+    greeting: "Dear mylove,",
     paragraphs: [
-      "Dear mylove,",
       "Hôm nay là sinh nhật của em, chị có đôi lời chúc đến với em rằng mong em sẽ luôn khỏe mạnh và xinh đẹp, có sức khỏe rồi thì làm việc gì cũng sẽ đạt hiệu quả, luôn được mọi người yêu quý và đặc biệt là sống vui vẻ hạnh phúc cùng với chị hehehe. Chúc mừng sinh nhật LyLy.",
       "Cảm ơn em đã cùng chị trải qua từ vui vẻ, buồn bã đến khi giận hờn nhưng chưa bao giờ em chọn rời bỏ chị.",
       "Chị yêu em nhiều lắm....Moah"
