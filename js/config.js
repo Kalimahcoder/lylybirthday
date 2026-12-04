@@ -6,7 +6,7 @@
 
 const CONFIG = {
   herName: "LyLy",            // Tên bạn gái
-  yourName: "Chị KaLy",          // Tên của bạn
+  yourName: "KaLy",          // Tên của bạn
   dateText: "05 · 12 · 2026",   // Ngày sinh nhật
 
   heroMessage:
