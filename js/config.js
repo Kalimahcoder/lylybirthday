@@ -14,18 +14,18 @@ const CONFIG = {
 
   // Ảnh lớn ở đầu trang (tự đổi qua lại mỗi vài giây). Nên dùng ảnh DỌC.
   heroPhotos: [
-    "asset/photo/hero1.jpg",
-    "asset/photo/hero2.jpg",
-    "asset/photo/hero3.jpg",
+    "asset/photo/hero1.JPG",
+    "asset/photo/hero2.JPG",
+    "asset/photo/hero3.JPG",
   ],
   heroCaption: "Cục cưng của chị",
 
   // Bộ sưu tập ảnh. Thêm/bớt bao nhiêu ảnh cũng được.
   gallery: [
-    { src: "asset/photo/1.jpg", caption: "Dễ thương quáaaaaa" },
-    { src: "asset/photo/2.jpg", caption: "Tone hồng đáng iu" },
-    { src: "asset/photo/3.jpg", caption: "Em ngắm cá còn chị ngắm em :>>" },
-    { src: "asset/photo/4.jpg", caption: "Em và biển" },
+    { src: "asset/photo/1.JPG", caption: "Dễ thương quáaaaaa" },
+    { src: "asset/photo/2.JPG", caption: "Tone hồng đáng iu" },
+    { src: "asset/photo/3.JPG", caption: "Em ngắm cá còn chị ngắm em :>>" },
+    { src: "asset/photo/4.JPG", caption: "Em và biển" },
     { src: "asset/photo/5.jpg", caption: "Giờ thì ngồi với chị" },
     { src: "asset/photo/6.jpg", caption: "Mãi bên nhau" },
   ],
